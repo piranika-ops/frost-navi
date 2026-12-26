@@ -1,0 +1,22 @@
+{
+  "name": "霜予測ナビ（岡山市東区中尾）",
+  "short_name": "霜予測",
+  "description": "明朝の霜・凍結を3気象モデルと放射冷却モデルで精密予測",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c4a6e",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
